@@ -1,0 +1,10 @@
+# compiled program
+*.exe
+build/
+
+# files the program writes while it runs
+audit_log.txt
+rejected.txt
+allocation_*.txt
+dispatch_*.txt
+report_*.txt
