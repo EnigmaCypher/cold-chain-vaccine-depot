@@ -1,14 +1,4 @@
-/*
-    COLD CHAIN - Vaccine Depot Management System
-    Quetta Divisional Vaccine Cold Store
-    FCP (C++) Lab - Semester Project, Fall 2026
 
-    Group members:
-        1. ______________________   Modules: ______________________
-        2. ______________________   Modules: ______________________
-
-    The six input files must be in the same folder as the program.
-*/
 #include <iostream>
 #include <fstream>
 #include <string>
